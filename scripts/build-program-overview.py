@@ -124,6 +124,8 @@ def build(source):
                             extra_class += ' week-coffee-inline'
                         else:
                             time_label = ''
+                    elif event['title'] == 'Paper Presentations #1':
+                        time_label = ''
                     output.append(f'      <td class="week-{event["kind"]}{extra_class}" rowspan="{rowspan}" colspan="{colspan}" headers="week-day-{day} week-time-{row}"{partial_style}><div class="week-event-content"><span class="week-event-title">{title}</span>{time_label}{closing}</div></td>')
                     col += colspan
                 elif grid[row][col] is None:
