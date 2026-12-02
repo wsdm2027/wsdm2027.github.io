@@ -20,10 +20,13 @@
 .tutorial-page .at-organizers { color: #555; background: #faf6f4; border-left: 3px solid #d9b3ab; padding: 10px 14px; border-radius: 0 8px 8px 0; margin-bottom: 16px !important; }
 .at-item strong { color: #333; font-weight: 600; }
 .at-abstract > strong { display: block; margin-bottom: 6px; font-size: 12.5px; letter-spacing: .08em; text-transform: uppercase; color: #961f12; }
+@media (max-width: 1199px) {
+  .at-item { scroll-margin-top: 12px; }
+}
 @media (max-width: 700px) {
   .at-toc { padding: 16px 18px; }
   .at-toc ol { grid-template-columns: 1fr; }
-  .at-item { padding: 24px 0 24px 0; }
+  .at-item { padding: 24px 0; }
   .at-item::before { position: static; display: flex; width: 36px; height: 36px; font-size: 13px; margin-bottom: 12px; }
   .tutorial-page .at-section .at-item h3 { font-size: 21px; }
   .tutorial-page .at-item p { font-size: 14px; }

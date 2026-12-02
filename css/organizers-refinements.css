@@ -54,6 +54,18 @@
   .organizers-refined .chairs-title::before,
   .organizers-refined .chairs-title::after { position: static; transform: none; flex: 1 1 24px; min-width: 16px; width: auto; height: 1px; }
 }
+@media (min-width: 601px) and (max-width: 1199px) {
+  .organizers-refined .chairs-section .chairs-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 100%;
+    gap: 24px;
+  }
+  .organizers-refined .chairs-section .chair-card {
+    flex: 1 1 220px;
+  }
+}
 @media (max-width: 600px) {
   .organizers-refined .chairs-section .chair-card { width: 100%; max-width: 280px; min-height: 320px; padding: 28px 20px 30px; }
   .organizers-refined .chairs-section .chairs-grid { width: 100%; grid-template-columns: minmax(0,1fr); }

@@ -66,4 +66,21 @@
 .reg-sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 @media(max-width:1000px){.reg-hero{grid-template-columns:minmax(0,1fr) 300px;gap:28px}.reg-pass{padding:20px 18px}.reg-pass-header{display:block}.reg-pass-header span{display:block;margin-top:5px}}
 @media(max-width:700px){.reg-hero{grid-template-columns:1fr;gap:24px;padding-bottom:26px}.registration-page .reg-lead{font-size:17px}.reg-deadline{padding:20px}.reg-deadline h2{font-size:26px}.reg-jump-links{gap:10px 20px;font-size:12px}.reg-pass-grid{grid-template-columns:1fr;gap:12px}.reg-pass-header{display:flex}.reg-pass-header span{margin-top:0}.reg-pass{padding:18px 20px}.reg-pass h3{font-size:22px}.reg-section{padding:28px 0}.registration-page h2{font-size:25px}.reg-section-title{align-items:flex-start}.reg-section-title>span{padding-top:6px}.reg-addons,.reg-policy-grid{grid-template-columns:1fr;gap:24px}.reg-table{min-width:650px}.reg-table th,.reg-table td{padding:11px 13px}.reg-guest-table{min-width:0}.reg-policy-contact{align-items:flex-start;flex-direction:column;gap:10px;padding:20px}.reg-policy-grid article{padding-top:16px}}
+@media screen and (max-width: 750px) {
+  .reg-table:not(.reg-guest-table) { table-layout: fixed; min-width: 36rem; }
+  .reg-table.reg-fees { min-width: 30rem; }
+  .reg-table:not(.reg-guest-table) thead th { width: auto; }
+  .reg-table:not(.reg-guest-table) thead th:first-child { width: clamp(7.5rem, 36vw, 11rem); }
+  .reg-table:not(.reg-guest-table) th:first-child {
+    position: sticky;
+    left: 0;
+    z-index: 1;
+    box-shadow: inset -1px 0 var(--line);
+  }
+  .reg-table:not(.reg-guest-table) tbody tr:nth-child(odd) th { background: #fff; }
+}
+@media screen and (max-width: 700px) {
+  .reg-jump-links { gap: 4px 18px; padding-block: 8px; }
+  .reg-jump-links a { display: inline-flex; align-items: center; min-height: 36px; font-size: 14px; }
+}
 @media print{.header,.mobile-nav,.reg-jump-links,.reg-actions{display:none!important}.registration-page{max-width:none;padding:0;font-size:11px}.reg-hero{padding-top:10px;gap:20px;grid-template-columns:1fr 260px}.reg-section{padding:20px 0}.reg-table{min-width:0;font-size:10px}.reg-table th,.reg-table td{padding:7px}.reg-table-wrap{overflow:visible}.reg-fees td{font-size:12px}.reg-pass,.reg-policy-grid article,.reg-deadline,.reg-policy-contact{break-inside:avoid}.reg-status-table td{print-color-adjust:exact;-webkit-print-color-adjust:exact}}

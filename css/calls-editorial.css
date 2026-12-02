@@ -29,12 +29,25 @@
 .call-pilot .cffp-section ul.pilot-checklist { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 16px; list-style: none; padding: 0; }
 .call-pilot .pilot-checklist > li { border: 1px solid var(--call-line); border-radius: 6px; padding: 20px 24px; margin: 0; font-size: 15px; }
 .call-pilot .pilot-part-title { display: block; padding: 18px 22px; border: 1px solid var(--call-line); border-left: 3px solid #d9b9af; border-radius: 4px; font-size: 17px; font-weight: 500; margin: 14px 0; }
+@media (max-width: 1199px) {
+  .call-pilot .call-jump-nav a,
+  .call-pilot .tutorial-actions .tutorial-secondary {
+    display: inline-flex;
+    align-items: center;
+    gap: .35em;
+    min-height: 44px;
+    min-width: 44px;
+  }
+  .call-pilot .tutorial-button.is-disabled,
+  .call-pilot .tutorial-button.is-disabled:hover { color: #514b47; }
+}
 @media (max-width: 700px) {
   .call-pilot .cffp-section-overview h2 { font-size: 24px; }
   .call-pilot .cffp-section h2 { font-size: 22px; }
   .call-pilot .cffp-section ul.pilot-checklist { grid-template-columns: 1fr; }
   .call-pilot .call-findings, .call-pilot .cffp-section .search-box-container { padding: 20px; }
   .call-pilot .tutorial-dates dt { max-width: 55%; }
+  .call-pilot .call-date { display: flex; flex-direction: column; justify-content: space-between; }
 }
 @media (min-width: 1100px) {
   .call-pilot .tutorial-chairs:has(> article:nth-child(3)) { grid-template-columns: repeat(3,minmax(0,1fr)); }

@@ -55,7 +55,13 @@
 }
 @media(max-width:480px) {
   .visa-content { padding-left: 20px; padding-right: 20px; }
-  .visa-page .visa-table th { width: 42%; overflow-wrap: normal; }
   .visa-page .footer { padding: 24px 20px; }
   .visa-page .footer-bottom { flex-direction: column; gap: 8px; }
+}
+
+@media screen and (max-width: 480px) {
+  .visa-table > tbody, .visa-table tr, .visa-page .visa-table :is(th, td) { display: block; }
+  .visa-page .visa-table th { width: auto; padding-block: 8px; }
+  .visa-page .visa-table td { border-top: 0; }
+  .visa-page .visa-table tr + tr th { border-top: 0; }
 }

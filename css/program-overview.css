@@ -195,7 +195,10 @@
   margin: 0 auto;
   padding: 0 48px 48px;
 }
-.program-grid-help { font-size: 13px; color: #666; margin: 0 0 12px; }
+.program-grid-help { display: none; font-size: 14px; color: #666; margin: 0 0 12px; }
+@media screen and (max-width: 1417px) {
+  .program-grid-help { display: block; }
+}
 .program-venue-note {
   margin: 0 0 20px;
   padding: 18px 20px;

@@ -23,6 +23,18 @@
 .sponsor-contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:60px;background:#faf7f5;padding:36px;border:1px solid var(--line);border-radius:5px;margin:0 0 44px}.sponsor-contact h2{font-size:28px}.sponsor-contact-intro>p:not(.sponsor-eyebrow){font-size:15px;color:#666}.sponsor-email{display:block;font-size:13px;margin-top:12px}.sponsor-chairs h3{font-size:17px;margin-bottom:8px}.sponsor-chairs article{display:flex;align-items:center;gap:18px;padding:18px 0;border-bottom:1px solid var(--line)}.sponsor-chairs article:last-child{border-bottom:0}.sponsor-chairs img{width:72px;height:72px;object-fit:cover;object-position:center top;border-radius:5px;flex-shrink:0}.sponsor-chairs h4{font-size:18px;margin-bottom:6px}.sponsor-chairs p{font-size:13px;color:#666;margin:0}.sponsor-footer{border-top:1px solid var(--line);padding:24px 0 32px;display:flex;justify-content:space-between;gap:20px;font-size:12px;color:#777}.sponsor-footer p{margin:0}.sponsor-sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 @media(max-width:1000px){.sponsor-page{padding:0 32px}.sponsor-hero{gap:32px;grid-template-columns:minmax(0,1fr) 280px}.sponsor-contact{gap:30px;padding:28px}.sponsor-activity-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:700px){.sponsor-page{padding:0 20px}.sponsor-hero{grid-template-columns:1fr;padding:36px 0 32px;gap:28px}.sponsor-page h1{font-size:36px}.sponsor-page .sponsor-lead{font-size:18px}.sponsor-values{grid-template-columns:1fr;gap:22px;padding-bottom:32px}.sponsor-section{padding:32px 0}.sponsor-page h2{font-size:25px}.sponsor-values h2{font-size:20px}.sponsor-contact{grid-template-columns:1fr;padding:24px;gap:26px}.sponsor-activity-grid{grid-template-columns:1fr}.sponsor-footer{flex-direction:column;gap:8px}.sponsor-details-label{display:none}.sponsor-actions{gap:18px}.sponsor-button{max-width:100%}.sponsor-chairs article{gap:12px}.sponsor-chairs img{width:60px;height:60px}.sponsor-chairs h4{font-size:16px}}
+@media screen and (max-width: 960px) {
+  .sponsor-table { table-layout: fixed; min-width: 51rem; }
+  .sponsor-table thead th { width: auto; }
+  .sponsor-table thead th:first-child { width: clamp(7.75rem, 36vw, 12rem); }
+  .sponsor-table th:first-child {
+    position: sticky;
+    left: 0;
+    z-index: 1;
+    box-shadow: inset -1px 0 var(--line);
+  }
+  .sponsor-table tbody th { padding-inline: 10px; overflow-wrap: anywhere; }
+}
 @media print{.sponsor-actions,.sponsor-button{display:none}.sponsor-page{max-width:none;padding:0}.sponsor-table{min-width:0;font-size:10px}.sponsor-table strong{font-size:16px}.sponsor-table th,.sponsor-table td{padding:8px 5px}.sponsor-table-scroll{overflow:visible}.sponsor-contact{break-inside:avoid}}
 
 /* Official Sponsors & Partners page */
