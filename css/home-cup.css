@@ -6,8 +6,6 @@
   position: relative;
   isolation: isolate;
   overflow: hidden;
-  max-width: var(--home-content-max);
-  margin-inline: auto;
   padding: clamp(20px, 2vw, 30px);
   border-radius: 12px;
   color: #f8f7f3;

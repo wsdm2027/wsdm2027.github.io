@@ -1,10 +1,76 @@
 /* Wider homepage information and a shared row for the two chair groups. */
-.home-typography { --home-content-max: 1504px; --home-gutter: 48px; }
+.home-typography { --home-gutter: 48px; }
+.home-typography .main-content { max-width: none; }
 .home-typography .home-calls { padding-left: var(--home-gutter); padding-right: var(--home-gutter); }
-.home-typography .home-calls .calls-container { max-width: var(--home-content-max); }
+.home-typography .home-calls .calls-container { max-width: none; }
+
+.hero-register {
+  display: inline-flex;
+  align-self: flex-start;
+  align-items: center;
+  gap: 0.875em;
+  margin-inline-start: 0.315em;
+  padding: 0.75em 1.125em;
+  border-radius: 4px;
+  background: #fff6e7;
+  color: #751b10;
+  font-weight: 600;
+  line-height: 1.4;
+  text-decoration: none;
+}
+.hero-register:hover { background: #fff; text-decoration: underline; text-underline-offset: 0.2em; }
+.hero-register:focus-visible { outline: 2px solid #fff; outline-offset: 4px; }
+
+/* Scale the desktop cards and skyline together from the 1500px layout. */
+@media (min-width: 1200px) {
+  .home-typography .hero {
+    --hero-unit: clamp(1rem, 1.066vw, 1.5rem);
+    font-size: var(--hero-unit);
+    min-height: 47.625em;
+    padding: 6.75em 1.25em 2.5em;
+  }
+  .home-typography .hero h1 {
+    font-size: 2.25em;
+    margin-bottom: var(--hero-unit);
+  }
+  .home-typography .hero > p {
+    font-size: 1.125em;
+    margin-bottom: var(--hero-unit);
+  }
+  .hero .info-container {
+    display: grid;
+    grid-template-columns: minmax(0, 42.4fr) minmax(0, 57.6fr);
+    align-items: start;
+    gap: 2em;
+    max-width: none;
+    min-height: 0;
+    margin-top: 0.625em;
+  }
+  .home-typography .hero .box1 {
+    width: 100%;
+    padding: 1.25em 1.375em;
+    gap: 0.75em;
+  }
+  .home-typography .hero .box1 .info-item { gap: 0.625em; }
+  .home-typography .hero .box1 .info-icon { width: 1.5em; height: 1.5em; }
+  .home-typography .hero .box1 .info-icon svg { width: 1.375em; height: 1.375em; }
+  .home-typography .hero .box1 :is(.info-content p, .info-label, .info-value) {
+    font-size: var(--hero-unit);
+  }
+  .hero .box3 { width: 95%; min-width: 0; height: auto; }
+  .hero .intro-section {
+    height: auto;
+    min-height: 23.75em;
+    padding: 1.5em;
+    box-shadow: 1em 1em #4d2c29;
+  }
+  .home-typography .hero .intro-section p {
+    font-size: 1.125em;
+    padding: 0.28em;
+  }
+}
+
 .home-chair-overview {
-  max-width: calc(var(--home-content-max) + 2 * var(--home-gutter));
-  margin: 0 auto;
   padding: 40px var(--home-gutter);
   display: grid;
   grid-template-columns: repeat(2,minmax(0,1fr));

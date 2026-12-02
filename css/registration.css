@@ -14,7 +14,7 @@
 .registration-page .reg-lead{font-size:19px;line-height:1.6;color:var(--muted);max-width:640px}
 .reg-meta{color:var(--muted);font-size:14px}
 .reg-actions{display:flex;align-items:center;flex-wrap:wrap;gap:14px 24px;margin-top:22px;font-size:14px}
-.reg-actions button{font:500 14px/1.5 'WSDM Registration Inter',Arial,sans-serif;border:1px solid #d7c4bd;background:#f4eeeb;color:#654a43;padding:12px 18px;border-radius:4px;cursor:not-allowed;opacity:1}
+.reg-actions .reg-register{background:var(--wine);color:#fff;padding:12px 18px;border-radius:4px}
 .reg-actions a{font-weight:500;text-decoration:none}
 .reg-actions a:hover{text-decoration:underline}
 .reg-deadline{border:1px solid var(--line);border-top:3px solid var(--wine);border-radius:4px;background:#faf7f5;padding:24px 26px}
