@@ -1,0 +1,7 @@
+# Revalidate the homepage on each visit, including the directory index.
+<IfModule mod_headers.c>
+  <Files "index.html">
+    Header onsuccess unset Cache-Control
+    Header always set Cache-Control "no-cache"
+  </Files>
+</IfModule>
