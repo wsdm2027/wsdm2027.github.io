@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accepted Demonstrations | WSDM 2027</title>
+  <!-- 基础样式（无媒体查询） -->
+  <link rel="stylesheet" href="css/base.css">
+
+  <!-- 响应式样式（按从大到小顺序） -->
+  <link rel="stylesheet" href="css/desktop-xl.css" media="(min-width: 2560px)">
+  <link rel="stylesheet" href="css/desktop-lg.css" media="(min-width: 1920px)">
+  <link rel="stylesheet" href="css/desktop-md.css" media="(min-width: 1600px)">
+  <link rel="stylesheet" href="css/desktop-sm.css" media="(min-width: 1200px)">
+  <link rel="stylesheet" href="css/tablet.css" media="(max-width: 1199px)">
+  <link rel="stylesheet" href="css/mobile.css" media="(max-width: 480px)">
+  <link rel="preload" href="fonts/inter/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/calls.css?v=df449f176995">
+  <link rel="stylesheet" href="css/tutorials.css?v=69aff56db13d">
+  <link rel="stylesheet" href="css/accepted-tutorials.css?v=d013956d07cd">
+  <link rel="stylesheet" href="css/calls-editorial.css?v=292e123d66f0">
+  <link rel="stylesheet" href="css/navigation.css?v=5396f1c85e2e">
+  <link rel="stylesheet" href="css/page-layout.css?v=a0d41ef0bf81">
+  <link rel="stylesheet" href="css/readability.css?v=209e7ea4b887">
+  <link rel="stylesheet" href="css/footer.css?v=2d027e2271c1">
+  <style>
+    /* Accepted demonstrations: four sessions, each with a numbered paper list. */
+    .demo-session { counter-reset: at; margin-top: 2.75rem; scroll-margin-top: 110px; }
+    .demo-session:first-of-type { margin-top: 0; }
+    .demo-session-heading {
+      display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.35rem 1rem;
+      margin: 0 0 1.35rem; padding-bottom: 0.55rem; border-bottom: 2px solid #961f12;
+    }
+    .tutorial-page .at-section .demo-session-heading h3 {
+      margin: 0; font-size: 1.45rem; line-height: 1.3; font-weight: 700;
+      color: #961f12; letter-spacing: -.01em; text-align: left;
+    }
+    .demo-session-time { font-size: 0.92rem; font-weight: 600; color: #555; }
+    .tutorial-page .at-section .at-item.demo-paper h4 {
+      font-size: 19px; line-height: 1.4; font-weight: 700; color: #961f12;
+      margin: 0 0 12px; text-align: left; letter-spacing: -.01em;
+    }
+    @media (max-width: 1199px) { .demo-session { scroll-margin-top: 12px; } }
+    @media (max-width: 700px) {
+      .tutorial-page .at-section .demo-session-heading h3 { font-size: 1.25rem; }
+      .tutorial-page .at-section .at-item.demo-paper h4 { font-size: 17px; }
+    }
+  </style>
+  <script src="js/navigation.js?v=c21d33d245ab" defer></script>
+</head>
+
+<body class="calls-typography">
+  <!-- Header -->
+  <header class="header" id="site-top">
+    <div class="logo">
+      <a href="./index.html">
+        <div class="logo-container">
+          <img src="./images/wsdm-2027.svg" alt="WSDM 2027 home" width="165" height="56" class="logo-rectangle">
+        </div>
+      </a>
+    </div>
+
+    <!-- Desktop navigation -->
+    <div class="nav">
+      <div class="nav-item">
+        <a href="./index.html">Home</a>
+      </div>
+      <div class="nav-item is-current">
+        <a href="#">Program</a>
+        <span class="dropdown-icon"></span>
+        <div class="dropdown-menu">
+          <a href="./program-overview.html">Overview</a>
+          <a href="./program-committee.html">Program Committee</a>
+          <a href="./accepted-workshops.html">Accepted Workshops</a>
+          <a href="./accepted-tutorials.html">Accepted Tutorials</a>
+          <a href="./accepted-demonstrations.html" aria-current="page">Accepted Demonstrations</a>
+        </div>
+      </div>
+      <div class="nav-item">
+        <a href="#">Attend</a>
+        <span class="dropdown-icon"></span>
+        <div class="dropdown-menu">
+          <a href="./registration.html">Registration</a>
+          <a href="./travel-venue.html">Venue &amp; Hotels</a>
+          <a href="./visa.html">Visa</a>
+          <a href="https://partnernet.hktb.com/en/destination/hong_kong_experiences/index.html" target="_blank" rel="noopener noreferrer">What to
+            do in HK</a>
+          <a href="./sigir-travel-grant.html">SIGIR Travel Grant</a>
+        </div>
+
+      </div>
+      <div class="nav-item">
+        <a href="#">WSDM Cup</a>
+        <span class="dropdown-icon" aria-hidden="true"></span>
+        <div class="dropdown-menu">
+          <a href="https://wsdmcup2027.github.io">Writing Agents for Community Notes</a>
+          <a href="https://wsdm2027-cup.github.io/agenticsearch/">Agentic Search over Instruction Trajectories</a>
+        </div>
+      </div>
+      <div class="nav-item">
+        <a href="#">Calls</a>
+        <span class="dropdown-icon"></span>
+        <div class="dropdown-menu">
+          <a href="./cffp.html">Call for Full Papers</a>
+          <a href="./cfsp.html">Call for Short Papers</a>
+          <a href="./cfdemo.html">Call for Demonstrations</a>
+          <a href="./cfworkshops.html">Call for Workshops</a>
+          <a href="./cftutorial.html">Call for Tutorials</a>
+          <a href="./cfidt.html">Call for Industry Day Talks</a>
+		  <a href="./cfdc.html">Call for Doctoral Consortium</a>
+		  <a href="./cfwc.html">Call for WSDM Cup Proposals</a>
+		  <a href="./cfp.html">Call for WSDM Day Presentations</a>
+        </div>
+      </div>
+      <div class="nav-item">
+        <a href="#">Sponsors</a>
+        <span class="dropdown-icon"></span>
+        <div class="dropdown-menu">
+          <a href="./official-sponsors-partners.html">Sponsors</a>
+          <a href="./sponsoring.html">Become a Sponsor</a>
+        </div>
+      </div>
+      <div class="nav-item">
+        <a href="./organizers.html">Organizers</a>
+
+      </div>
+    </div>
+
+    <!-- Desktop search -->
+    <div class="desktop-search">
+      <div class="search">
+      </div>
+    </div>
+
+    <!-- Right side container for search and menu -->
+    <div class="header-right">
+      <div class="search">
+      </div>
+
+      <!-- Mobile menu button -->
+      <div class="mobile-menu-button">
+        <div class="menu-icon">
+          <span></span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation -->
+  <div class="mobile-nav">
+    <div class="mobile-nav-content">
+      <div class="mobile-nav-header">
+        <div class="logo">
+          <a href="./index.html">WSDM 2027</a>
+        </div>
+        <div class="close-button">
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+      <div class="mobile-nav-items">
+        <div class="mobile-nav-item">
+          <a href="./index.html">Home</a>
+        </div>
+        <div class="mobile-nav-item">
+          <a href="#">Program</a>
+          <div class="mobile-dropdown">
+            <a href="./program-overview.html">Overview</a>
+            <a href="./program-committee.html">Program Committee</a>
+            <a href="./accepted-workshops.html">Accepted Workshops</a>
+            <a href="./accepted-tutorials.html">Accepted Tutorials</a>
+            <a href="./accepted-demonstrations.html" aria-current="page">Accepted Demonstrations</a>
+          </div>
+        </div>
+        <div class="mobile-nav-item">
+          <a href="#">Attend</a>
+          <div class="mobile-dropdown">
+            <a href="./registration.html">Registration</a>
+            <a href="./travel-venue.html">Venue &amp; Hotels</a>
+            <a href="./visa.html">Visa</a>
+            <a href="https://partnernet.hktb.com/en/destination/hong_kong_experiences/index.html" target="_blank" rel="noopener noreferrer">What
+              to do in HK</a>
+            <a href="./sigir-travel-grant.html">SIGIR Travel Grant</a>
+          </div>
+        </div>
+        <div class="mobile-nav-item">
+          <a href="#">WSDM Cup</a>
+          <div class="mobile-dropdown">
+            <a href="https://wsdmcup2027.github.io">Writing Agents for Community Notes</a>
+            <a href="https://wsdm2027-cup.github.io/agenticsearch/">Agentic Search over Instruction Trajectories</a>
+          </div>
+        </div>
+        <div class="mobile-nav-item">
+          <a href="#">Calls</a>
+          <div class="mobile-dropdown">
+            <a href="./cffp.html">Call for Full Papers</a>
+            <a href="./cfsp.html">Call for Short Papers</a>
+            <a href="./cfdemo.html">Call for Demonstrations</a>
+            <a href="./cfworkshops.html">Call for Workshops</a>
+            <a href="./cftutorial.html">Call for Tutorials</a>
+            <a href="./cfidt.html">Call for Industry Day Talks</a>
+			<a href="./cfdc.html">Call for Doctoral Consortium</a>
+			<a href="./cfwc.html">Call for WSDM Cup Proposals</a>
+			<a href="./cfp.html">Call for WSDM Day Presentations</a>
+          </div>
+        </div>
+        <div class="mobile-nav-item">
+          <a href="#">Sponsors</a>
+          <div class="mobile-dropdown">
+            <a href="./official-sponsors-partners.html">Sponsors</a>
+            <a href="./sponsoring.html">Become a Sponsor</a>
+          </div>
+        </div>
+        <div class="mobile-nav-item">
+          <a href="./organizers.html">Organizers</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main content -->
+  <main class="readable-call call-page tutorial-page call-pilot" id="main-content">
+    <div class="call-content">
+
+      <section class="tutorial-hero at-hero" aria-labelledby="call-title">
+        <div class="tutorial-intro">
+          <p class="tutorial-eyebrow">WSDM 2027 · Hong Kong</p>
+          <h1 id="call-title">Accepted Demonstrations</h1>
+          <p class="tutorial-lead">WSDM 2027 is pleased to feature sixteen demonstrations across four sessions, showcasing agentic systems, retrieval tools, and data-mining applications for real-world problems.</p>
+          <p class="pilot-status">Demo sessions: February 15 &amp; 19, 2027 · Hong Kong.</p>
+        </div>
+      </section>
+
+      <section class="cffp-section at-section" id="demonstrations">
+        <h2>Demo Schedule</h2>
+        <nav class="at-toc" aria-label="Demo sessions">
+          <ol>
+            <li><a href="#demo-1"><span class="at-num">01</span>Demo 1 · 15 Feb, 13:30–15:00</a></li>
+            <li><a href="#demo-2"><span class="at-num">02</span>Demo 2 · 15 Feb, 15:30–17:00</a></li>
+            <li><a href="#demo-3"><span class="at-num">03</span>Demo 3 · 19 Feb, 10:30–12:00</a></li>
+            <li><a href="#demo-4"><span class="at-num">04</span>Demo 4 · 19 Feb, 13:30–15:00</a></li>
+          </ol>
+        </nav>
+        <div class="at-list">
+
+          <section class="demo-session" id="demo-1" aria-labelledby="demo-title-1">
+            <div class="demo-session-heading">
+              <h3 id="demo-title-1">Demo 1</h3>
+              <span class="demo-session-time">Monday, 15 February · 13:30–15:00</span>
+            </div>
+
+            <article class="at-item demo-paper">
+              <h4>VidEngram: Agentic Long-Term Video Understanding via Structured Hierarchical Memory</h4>
+              <p class="at-organizers"><strong>Authors:</strong> Zinuo Cheng, Yueqian Lin, Zhongxi Wang, Hai Li, Yiran Chen</p>
+            </article>
+
+            <article class="at-item demo-paper">
+              <h4>Skills on Board: Maintaining Agent Skills as Typed Data</h4>
+              <p class="at-organizers"><strong>Authors:</strong> Li Liu, Jiaming Qu, Zhiyu Chen, Pei Zhang, Omar Alonso</p>
+            </article>
+
+            <article class="at-item demo-paper">
+              <h4>AgenticPracticum: A Multi-Agent LLM Testbed for Practising End-to-End Data-Science Engagements</h4>
+              <p class="at-organizers"><strong>Authors:</strong> Kwan Hui Lim, Carmen Kar Hang Lee, Vanessa Liu, Yongqing Zhu</p>
+            </article>
+
+            <article class="at-item demo-paper">
+              <h4>ProDebugger: A Programmable Platform for Evidence-Grounded Debugging of LLM Agent Trajectories</h4>
+              <p class="at-organizers"><strong>Authors:</strong> Jintian Hu, Yuyang Li, CHUYI DENG, Tianyi Tang, Jie-Jing Shao, An Li, Ivor Tsang, Haiyan Yin</p>
+            </article>
+          </section>
+
+          <section class="demo-session" id="demo-2" aria-labelledby="demo-title-2">
+            <div class="demo-session-heading">
+              <h3 id="demo-title-2">Demo 2</h3>
+              <span class="demo-session-time">Monday, 15 February · 15:30–17:00</span>
+            </div>
+
+            <article class="at-item demo-paper">
+              <h4>PersCase: A Retrieval-Augmented LLM Authoring Tool for Personalised Professional Case Studies</h4>
+              <p class="at-organizers"><strong>Authors:</strong> Kwan Hui Lim, Lyndon Lim, Vincent Ng, Marcus Lee, Ding Ding</p>
+            </article>
+
+            <article class="at-item demo-paper">
+              <h4>SoCareGuard: A Privacy and Professional-Ethics Guardrail Proxy for Commercial LLMs in Social Service Practice</h4>
+              <p class="at-organizers"><strong>Authors:</strong> Kwan Hui Lim, Terence Tuck Sheng Yow, You Jin Chung, Whee Peng Chan, Andrew Z H Yee</p>
+            </article>
+
+            <article class="at-item demo-paper">
+              <h4>ClaimPilot: An Agentic System for Auditable Healthcare Claims Anomaly Investigation</h4>
+              <p class="at-organizers"><strong>Authors:</strong> Xiangyu Wen, Xuchen Li, Ronald Hagan, Ning Wang, Kaixiong Zhou</p>
+            </article>
+
+            <article class="at-item demo-paper">
+              <h4>CHiLLER: Calibrated Human-in-the-Loop Short-Answer Grading with Grounded Feedback</h4>
+              <p class="at-organizers"><strong>Authors:</strong> Pranav Raikote, Korbinian Randl, Ioanna Miliou, Panagiotis Papapetrou</p>
+            </article>
+          </section>
+
+          <section class="demo-session" id="demo-3" aria-labelledby="demo-title-3">
+            <div class="demo-session-heading">
+              <h3 id="demo-title-3">Demo 3</h3>
+              <span class="demo-session-time">Friday, 19 February · 10:30–12:00</span>
+            </div>
+
+            <article class="at-item demo-paper">
+              <h4>GeoLens: A Workbench for Comparing Zero-Shot Social Media Geolocation Engines</h4>
+              <p class="at-organizers"><strong>Authors:</strong> Kwan Hui Lim, Menglin Li, Kunrong Li, Roy Ka-Wei Lee, Zhu Sun</p>
+            </article>
+
+            <article class="at-item demo-paper">
+              <h4>BR2IDGE – Benchmarking Recommendation and Retrieval Integration for Diverse and Generalized Evaluation</h4>
+              <p class="at-organizers"><strong>Authors:</strong> André Lima, Davi Greco, Lucas Eduardo Bernardes, Messias Feres, Nicola Ferro, Marcos Gonçalves, Leonardo Rocha, Felipe Viegas</p>
+            </article>
+
+            <article class="at-item demo-paper">
+              <h4>Good Papers: Telling Which Research Papers Are Worth Reading</h4>
+              <p class="at-organizers"><strong>Authors:</strong> Zhenyu Lei, Shangbin Feng, Zhaoxuan Tan, Binchi Zhang, Zihan Chen, Ruocheng Guo, Heng Wang, Chenyang Qiu, Song Wang, Yushun Dong, Yue Zhao, Jundong Li</p>
+            </article>
+
+            <article class="at-item demo-paper">
+              <h4>KGQueryXplorer: Ranked SPARQL Candidates for Auditable Natural Language Querying over Knowledge Graph</h4>
+              <p class="at-organizers"><strong>Authors:</strong> Muhammad Asif Suryani, Kanishka Silva, Brigitte Mathiak</p>
+            </article>
+          </section>
+
+          <section class="demo-session" id="demo-4" aria-labelledby="demo-title-4">
+            <div class="demo-session-heading">
+              <h3 id="demo-title-4">Demo 4</h3>
+              <span class="demo-session-time">Friday, 19 February · 13:30–15:00</span>
+            </div>
+
+            <article class="at-item demo-paper">
+              <h4>Auto-ABM: A Simulation-First Workbench for Trace-Grounded Agent-Based Modeling</h4>
+              <p class="at-organizers"><strong>Authors:</strong> ShuHan Zhang</p>
+            </article>
+
+            <article class="at-item demo-paper">
+              <h4>FluScope: A Fine-Grained Spatiotemporal Analytics System for Urban Influenza Surveillance</h4>
+              <p class="at-organizers"><strong>Authors:</strong> Tianyi He, Sijie Liu, Yumeng Jin, Kekai Wang, Sibo Guo, Guanyao Li, Yusi Li, Hoiman Ng</p>
+            </article>
+
+            <article class="at-item demo-paper">
+              <h4>VGate: Auditing What Retrieval Gates Learn for Vision-Language Models</h4>
+              <p class="at-organizers"><strong>Authors:</strong> Anvita Prasad</p>
+            </article>
+
+            <article class="at-item demo-paper">
+              <h4>PolyClustX: A Unified Framework for Multi-View and Multimodal Clustering</h4>
+              <p class="at-organizers"><strong>Authors:</strong> Abdelheq Mokhtari, Lazhar labiod, Mohamed Nadif</p>
+            </article>
+          </section>
+
+        </div>
+      </section>
+
+      <footer class="site-footer">
+      <div class="site-footer-inner">
+        <p class="site-footer-copyright">© 2027 WSDM 2027. All rights reserved.</p>
+        <a class="site-footer-top" href="#site-top">Back to top ↑</a>
+      </div>
+    </footer>
+</div></main>
+
+    <script>
+      document.addEventListener('DOMContentLoaded', function () {
+        const mobileMenuBtn = document.querySelector('.mobile-menu-button');
+        const closeBtn = document.querySelector('.close-button');
+        const mobileNav = document.querySelector('.mobile-nav');
+
+        if (mobileMenuBtn) {
+          mobileMenuBtn.addEventListener('click', function () {
+            mobileNav.classList.add('active');
+          });
+        }
+
+        if (closeBtn) {
+          closeBtn.addEventListener('click', function () {
+            mobileNav.classList.remove('active');
+          });
+        }
+
+        // 点击菜单外部关闭菜单
+        document.addEventListener('click', function (event) {
+          if (mobileNav.classList.contains('active') &&
+            !mobileNav.contains(event.target) &&
+            !mobileMenuBtn.contains(event.target)) {
+            mobileNav.classList.remove('active');
+          }
+        });
+
+        // 移动端下拉菜单切换
+        const mobileNavItems = document.querySelectorAll('.mobile-nav-item');
+        mobileNavItems.forEach(item => {
+          const link = item.querySelector('a');
+          if (link.nextElementSibling && link.nextElementSibling.classList.contains('mobile-dropdown')) {
+            link.addEventListener('click', function (e) {
+              e.preventDefault();
+              item.classList.toggle('active');
+            });
+          }
+        });
+      });
+    </script>
+</body>
+
+</html>
