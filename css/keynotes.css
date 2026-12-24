@@ -1,0 +1,123 @@
+@font-face {
+  font-family: "WSDM Keynotes Inter";
+  src: url("../fonts/inter/inter-latin.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+.keynotes {
+  --wine: #961f12;
+  --line: #e7dcd7;
+  max-width: var(--page-wide);
+  margin: 0 auto;
+  padding: var(--page-heading-space) var(--page-gutter) 32px;
+  font: 400 var(--readable-body)/1.7 "WSDM Keynotes Inter", sans-serif;
+}
+.keynotes :is(h1, h2, h3) { font-weight: 600; line-height: 1.3; letter-spacing: -.02em; }
+.keynotes a { color: var(--wine); text-decoration: none; text-underline-offset: 4px; }
+.keynotes a:hover { text-decoration: underline; }
+.keynotes a:focus-visible { outline: 2px solid var(--wine); outline-offset: 3px; }
+.keynotes time { font-variant-numeric: tabular-nums; }
+.keynotes-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 12px 24px;
+  flex-wrap: wrap;
+  padding-bottom: 32px;
+  border-bottom: 1px solid var(--line);
+  color: #555;
+}
+.keynotes-eyebrow { color: var(--wine); font-size: 12px; font-weight: 600; letter-spacing: .09em; text-transform: uppercase; }
+.keynotes-heading h1 { font-size: clamp(34px, 3.6vw, 48px); color: var(--wine); margin: 10px 0 12px; }
+.keynotes-heading a { font-size: 16px; font-weight: 500; }
+.keynotes-layout {
+  display: grid;
+  grid-template-columns: minmax(282px, 25%) minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(36px, 5vw, 80px);
+}
+.keynotes-schedule { margin-top: 36px; border-top: 3px solid var(--wine); padding: 24px; background: #faf6f4; }
+.keynotes-schedule div + div { margin-top: 24px; border-top: 1px solid var(--line); padding-top: 24px; }
+.keynotes-schedule h2 { font-size: 17px; margin-bottom: 10px; }
+.keynotes-schedule ul { list-style: none; }
+.keynotes-schedule a { display: flex; align-items: baseline; gap: 16px; padding: 6px 0; font-size: 16px; }
+.keynotes-schedule time { color: #62504a; font-size: 14px; }
+.keynotes-schedule p { font-size: 14px; color: #666; margin-top: 20px; }
+@media screen and (min-width: 901px) and (min-height: 640px) {
+  .keynotes-schedule { position: sticky; top: 16px; }
+}
+
+.keynote { padding: 36px 0; }
+.keynote-return { display: none; }
+@media screen and (max-width: 900px), screen and (max-height: 639px) {
+  .keynote-return { display: inline-block; font-size: 15px; margin-top: 18px; padding: 6px 0; }
+}
+.keynote + .keynote { border-top: 1px solid var(--line); }
+.keynote:target .keynote-speaker img { outline: 2px solid var(--wine); outline-offset: 4px; }
+.keynote-speaker {
+  display: grid;
+  grid-template-columns: 136px minmax(0, 1fr);
+  gap: 10px 28px;
+  align-items: center;
+}
+.keynote-speaker img { grid-row: span 2; border-radius: 50%; object-fit: cover; }
+.keynote-time span { white-space: nowrap; }
+.keynote-time span::before { content: " · "; }
+.keynote-time { font-weight: 600; color: var(--wine); font-size: 14px; }
+.keynote-speaker h2 { font-size: clamp(24px, 2.3vw, 32px); margin: 5px 0 2px; }
+.keynote-affiliation { color: #555; }
+.keynote-pending { font-size: 15px; color: #666; }
+.keynote-title { font-size: clamp(20px, 1.6vw, 24px); color: var(--wine); }
+.keynote > h3 { font-size: 20px; margin: 28px 0 12px; }
+.keynote > p { max-width: 84ch; }
+.keynote > p + p { margin-top: 14px; }
+
+@media (max-width: 900px) {
+  .keynotes-layout { display: block; }
+  .keynotes-schedule {
+    margin-top: 0;
+    background: transparent;
+    border-top: none;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+    border-bottom: 1px solid var(--line);
+    padding: 24px 0;
+  }
+  .keynotes-schedule div + div { margin: 0; padding: 0; border: 0; }
+  .keynotes-schedule a { gap: 10px; font-size: 15px; }
+  .keynotes-schedule p { grid-column: 1 / -1; margin: 0; }
+}
+@media (max-width: 760px) {
+  .keynotes-heading { padding-bottom: 20px; }
+  .keynotes-heading p:last-child { font-size: 15px; }
+  .keynotes-schedule { grid-template-columns: 1fr; padding: 20px 0; }
+  .keynotes-schedule div { display: grid; grid-template-columns: 32% 1fr; column-gap: 12px; }
+  .keynotes-schedule h2 { font-size: 15px; padding-top: 8px; }
+  .keynotes-schedule a { font-size: 15px; min-height: 40px; }
+  .keynote { padding: 28px 0; }
+  .keynote-speaker { grid-template-columns: 88px minmax(0, 1fr); gap: 14px 18px; }
+  .keynote-speaker img { grid-row: auto; width: 88px; height: 88px; }
+  .keynote-title, .keynote-pending { grid-column: 1 / -1; }
+  .keynote-time { font-size: 13px; }
+  .keynote-affiliation { font-size: 15px; }
+  .keynote > h3 { margin-top: 22px; }
+}
+@media (max-width: 440px) {
+  .keynote-time span { display: block; }
+  .keynote-time span::before { content: none; }
+}
+@media (max-width: 380px) {
+  .keynotes-heading p:last-child { text-wrap: balance; }
+  .keynotes-schedule div { display: block; }
+  .keynotes-schedule h2 { padding: 0; margin-bottom: 2px; }
+  .keynote-speaker { grid-template-columns: 68px minmax(0, 1fr); gap: 12px; }
+  .keynote-speaker img { width: 68px; height: 68px; }
+}
+@media print {
+  .keynotes-schedule, .keynotes-heading a { display: none; }
+  .keynotes-layout { display: block; }
+  .keynote-speaker { break-inside: avoid; }
+  .keynote h3 { break-after: avoid; }
+}

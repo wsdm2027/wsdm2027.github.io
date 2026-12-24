@@ -16,6 +16,14 @@
   <link rel="stylesheet" href="css/tablet.css" media="(max-width: 1199px)">
   <link rel="stylesheet" href="css/mobile.css" media="(max-width: 480px)">
   <style>
+    .speakers-section > h2 { margin-bottom: 6px; }
+    .speakers-section .speaker-order { margin-bottom: 24px; color: #fce6e2; font-size: 14px; }
+    .speakers-section .speakers-grid { margin-top: 0; }
+    .speakers-section a.speaker { text-decoration: none; cursor: pointer; }
+    .speakers-section .speaker:focus-visible { outline: 3px solid white; outline-offset: 3px; }
+    .speakers-section .speaker:is(:hover, :focus-visible) h3 { text-decoration: underline; text-underline-offset: 4px; }
+    .speakers-section .keynotes-link { display: inline-block; margin-top: 24px; color: white; text-underline-offset: 5px; }
+
     /* Homepage keynote speakers: all seven in one row on desktop. */
     @media (min-width: 1200px) {
       .speakers-section .speakers-grid {
@@ -491,6 +499,7 @@
         <span class="dropdown-icon"></span>
         <div class="dropdown-menu">
           <a href="./program-overview.html">Overview</a>
+          <a href="./keynotes.html">Keynotes</a>
           <a href="./program-committee.html">Program Committee</a>
           <a href="./accepted-workshops.html">Accepted Workshops</a>
           <a href="./accepted-tutorials.html">Accepted Tutorials</a>
@@ -588,6 +597,7 @@
           <a href="#">Program</a>
           <div class="mobile-dropdown">
             <a href="./program-overview.html">Overview</a>
+            <a href="./keynotes.html">Keynotes</a>
             <a href="./program-committee.html">Program Committee</a>
             <a href="./accepted-workshops.html">Accepted Workshops</a>
             <a href="./accepted-tutorials.html">Accepted Tutorials</a>
@@ -738,43 +748,45 @@
     <!-- Keynote Speakers -->
     <section class="speakers-section">
       <h2>Keynote Speakers</h2>
+      <p class="speaker-order">Listed in order of presentation.</p>
       <div class="speakers-grid">
-        <div class="speaker">
-          <img src="./images/speaker/bowenzhou.jpg" alt="Bowen Zhou" loading="lazy">
+        <a class="speaker" href="./keynotes.html#bowen-zhou">
+          <img src="./images/speaker/bowenzhou.jpg" alt="" loading="lazy">
           <h3>Bowen Zhou</h3>
-          <p>IEEE Fellow &amp; CAAI Fellow; Director & Chief Scientist of Shanghai AI Lab, Chair Professor at Tsinghua University</p>
-        </div>
-        <div class="speaker">
-          <img src="./images/speaker/backstrom.jpg" alt="Lars Backstrom" loading="lazy">
-          <h3>Lars Backstrom</h3>
-          <p>Vice President of Meta</p>
-        </div>
-        <div class="speaker">
-          <img src="./images/speaker/Jingrui-He-2022.jpg" alt="Jingrui He" loading="lazy">
-          <h3>Jingrui He</h3>
-          <p>Professor, University of Illinois Urbana-Champaign</p>
-        </div>
-        <div class="speaker">
-          <img src="./images/speaker/chua.jpg" alt="Tat-Seng Chua" loading="lazy">
-          <h3>Tat-Seng Chua</h3>
-          <p>Professor, National University of Singapore; Fellow of the Singapore National Academy of Science</p>
-        </div>
-        <div class="speaker">
-          <img src="./images/speaker/jimmy.jpg" alt="Jimmy Huang" loading="lazy">
+          <p>IEEE Fellow &amp; CAAI Fellow; Director &amp; Chief Scientist of Shanghai AI Lab, Chair Professor at Tsinghua University</p>
+        </a>
+        <a class="speaker" href="./keynotes.html#jimmy-huang">
+          <img src="./images/speaker/jimmy.jpg" alt="" loading="lazy">
           <h3>Jimmy Huang</h3>
           <p>Fellow of Canadian Academy of Engineering; Tier 1 York Research Chair Professor, York University</p>
-        </div>
-        <div class="speaker">
-          <img src="./images/speaker/baeza-yates.jpg" alt="Ricardo Baeza-Yates" loading="lazy">
-          <h3>Ricardo Baeza&#8209;Yates</h3>
-          <p>ACM Fellow &amp; IEEE Fellow; Professor, University of Chile</p>
-        </div>
-        <div class="speaker">
-          <img src="./images/speaker/gionis.jpg" alt="Aristides Gionis" loading="lazy">
+        </a>
+        <a class="speaker" href="./keynotes.html#jingrui-he">
+          <img src="./images/speaker/Jingrui-He-2022.jpg" alt="" loading="lazy">
+          <h3>Jingrui He</h3>
+          <p>Professor, University of Illinois Urbana-Champaign</p>
+        </a>
+        <a class="speaker" href="./keynotes.html#tat-seng-chua">
+          <img src="./images/speaker/chua.jpg" alt="" loading="lazy">
+          <h3>Tat-Seng Chua</h3>
+          <p>Professor, National University of Singapore; Fellow of the Singapore National Academy of Science</p>
+        </a>
+        <a class="speaker" href="./keynotes.html#aristides-gionis">
+          <img src="./images/speaker/gionis.jpg" alt="" loading="lazy">
           <h3>Aristides Gionis</h3>
           <p>WASP Professor, KTH Royal Institute of Technology</p>
-        </div>
+        </a>
+        <a class="speaker" href="./keynotes.html#ricardo-baeza-yates">
+          <img src="./images/speaker/baeza-yates.jpg" alt="" loading="lazy">
+          <h3>Ricardo Baeza&#8209;Yates</h3>
+          <p>Search Chief Scientist at You.com<br>ACM Fellow &amp; IEEE Fellow</p>
+        </a>
+        <a class="speaker" href="./keynotes.html#lars-backstrom">
+          <img src="./images/speaker/backstrom.jpg" alt="" loading="lazy">
+          <h3>Lars Backstrom</h3>
+          <p>Vice President of Meta</p>
+        </a>
       </div>
+      <a class="keynotes-link" href="./keynotes.html">View keynote schedule <span aria-hidden="true">&rarr;</span></a>
     </section>
 
     <section class="home-cup" aria-labelledby="cup-title">

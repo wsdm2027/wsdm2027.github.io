@@ -36,6 +36,8 @@ class AgendaParser(HTMLParser):
                 event['closing_start'] = minutes(attrs['data-closing-start'])
                 assert self.start < event['closing_start'] < self.end
             self.days[-1].append(event)
+        if tag == 'a' and 'program-event-name' in attrs.get('class', '').split():
+            self.days[-1][-1]['href'] = attrs['href']
 
 def build(source):
     parser = AgendaParser()
@@ -126,7 +128,12 @@ def build(source):
                             time_label = ''
                     elif event['title'] == 'Paper Presentations #1':
                         time_label = ''
-                    output.append(f'      <td class="week-{event["kind"]}{extra_class}" rowspan="{rowspan}" colspan="{colspan}" headers="week-day-{day} week-time-{row}"{partial_style}><div class="week-event-content"><span class="week-event-title">{title}</span>{time_label}{closing}</div></td>')
+                    content = f'<span class="week-event-title">{title}</span>{time_label}{closing}'
+                    if 'href' in event:
+                        content = f'<a class="week-event-content" href="{escape(event["href"])}">{content}</a>'
+                    else:
+                        content = f'<div class="week-event-content">{content}</div>'
+                    output.append(f'      <td class="week-{event["kind"]}{extra_class}" rowspan="{rowspan}" colspan="{colspan}" headers="week-day-{day} week-time-{row}"{partial_style}>{content}</td>')
                     col += colspan
                 elif grid[row][col] is None:
                     span = 1

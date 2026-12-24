@@ -296,6 +296,10 @@
   border-bottom: 1px solid #e9dfda;
 }
 .program-week-table .week-event-keynote { background: #961f12; color: #fff; }
+.program-week-table a.week-event-content { color: inherit; text-decoration: none; }
+.program-week-table a.week-event-content:hover { background: #7a1207; }
+.program-week-table a.week-event-content:focus-visible { outline: 2px solid currentColor; outline-offset: -4px; }
+.program-week-table a.week-event-content:is(:hover, :focus-visible) .week-event-title { text-decoration: underline; text-underline-offset: 2px; }
 .program-week-table .week-event-break { background: #f3f3f3; color: #555; }
 .program-week-table .week-coffee-inline .week-event-content {
   flex-direction: row;
@@ -386,7 +390,10 @@
 .event-break .program-event-label { background: #f3f3f3; color: #666; }
 .event-social .program-event-label { background: #4a4a4a; color: #fff; }
 .program-event-name { display: block; }
+.program-event a.program-event-name { color: var(--program-wine); text-decoration: underline; text-underline-offset: 3px; }
+.program-event a.program-event-name:hover { text-decoration-thickness: 2px; }
 .program-event-note { color: #777; }
+.event-keynote .program-event-note { color: #555; }
 .program-resources-heading { background: transparent; color: #333; clip-path: none; padding: 32px 0 0; border-top: 1px solid #e7dcd7; }
 .program-resources-heading h2 { color: #333; font-size: 28px; }
 .program-resources-heading p { color: #666; font-size: 15px; }
